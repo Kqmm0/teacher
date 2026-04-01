@@ -1,0 +1,100 @@
+"use client";
+
+import {
+  Code2,
+  Layers,
+  Sparkles,
+  MessageSquare,
+  Brain,
+  GraduationCap,
+  TrendingUp,
+  Terminal,
+  MessageCircle,
+  Search,
+  Palette,
+  Image,
+  FileText,
+  BookOpen,
+  Target,
+  Zap,
+  Trophy,
+  Star,
+  ChevronRight,
+  ChevronLeft,
+  ChevronDown,
+  Check,
+  Copy,
+  Lock,
+  Unlock,
+  Play,
+  ArrowRight,
+  ArrowLeft,
+  Home,
+  LayoutDashboard,
+  GitBranch,
+  FolderOpen,
+  Lightbulb,
+  Flame,
+  Award,
+  Clock,
+  Filter,
+  ExternalLink,
+  Menu,
+  X,
+  type LucideProps,
+} from "lucide-react";
+
+const iconMap = {
+  Code2,
+  Layers,
+  Sparkles,
+  MessageSquare,
+  Brain,
+  GraduationCap,
+  TrendingUp,
+  Terminal,
+  MessageCircle,
+  Search,
+  Palette,
+  Image,
+  FileText,
+  BookOpen,
+  Target,
+  Zap,
+  Trophy,
+  Star,
+  ChevronRight,
+  ChevronLeft,
+  ChevronDown,
+  Check,
+  Copy,
+  Lock,
+  Unlock,
+  Play,
+  ArrowRight,
+  ArrowLeft,
+  Home,
+  LayoutDashboard,
+  GitBranch,
+  FolderOpen,
+  Lightbulb,
+  Flame,
+  Award,
+  Clock,
+  Filter,
+  ExternalLink,
+  Menu,
+  X,
+} as const;
+
+export type IconName = keyof typeof iconMap;
+
+interface IconProps extends LucideProps {
+  name: IconName;
+}
+
+export function Icon({ name, ...props }: IconProps) {
+  const LucideIcon = iconMap[name];
+  if (!LucideIcon) return null;
+  return <LucideIcon {...props} />;
+}
